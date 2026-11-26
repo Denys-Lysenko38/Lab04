@@ -1,0 +1,8 @@
+{
+  "name": "sfml-collision",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "sfml"
+  ],
+  "builtin-baseline": "e6d62cc9ce8f8d9687df14521118f2ec3c10ee6a"
+}
